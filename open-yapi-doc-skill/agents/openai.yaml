@@ -1,0 +1,4 @@
+interface:
+  display_name: "YApi API Doc Import"
+  short_description: "Build YApi-compatible API import docs"
+  default_prompt: "Use $open-yapi-doc-skill to produce YApi-compatible Swagger or Postman import files."
